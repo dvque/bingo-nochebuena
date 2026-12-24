@@ -8,12 +8,22 @@ Bombo de bingo de 90 bolas en 3D para poner en la tele y jugar en familia con ca
 - Una cámara sigue a cada bola en un plano secuencia por un recorrido que siempre cambia.
 - Se apunta el bote al empezar y se reparte entre línea y bingo.
 - Locutor en castellano, música de fondo y celebraciones.
+- **Modo sorpresa**: 50 sucesos que cambian el orden de la partida (el repartidor trae dos bolas, el perro se come una, se va la luz, los Reyes Magos traen tres…). Sale uno cada cuatro o cinco bolas, sin repetirse, y se anuncia en pantalla para que todos estén atentos. Una bola cantada nunca se anula. Se elige al empezar la partida o en Ajustes.
+- **Modo tele**: si se abre en el navegador de un televisor o en un aparato lento, el juego quita el 3D y funciona en una versión ligera.
 
 Teclas: `Espacio` saca bola, `A` automático, `L` línea, `B` bingo, `M` música.
 
-Si va lento, pon **Ajustes > Gráficos** en «Ligera» y el plano secuencia en «Corto».
+## En la tele
+
+Lo que mejor se ve es abrirlo en un portátil o en el móvil y mandar la pantalla a la tele (cable HDMI, AirPlay o Chromecast): así sale el salón en 3D completo.
+
+También se puede abrir en el navegador de la propia tele. Ahí arranca en **modo tele**, sin 3D. Se puede forzar con `?tele` al final de la dirección y evitar con `?tele=0`, o cambiar en **Ajustes > Gráficos**. El botón OK del mando saca bola.
+
+Si en un ordenador va lento, pon **Ajustes > Gráficos** en «Ligera» y el plano secuencia en «Corto».
 
 ## Probarlo en local
+
+Para probar un suceso concreto, añade `?suceso=13` (del 1 al 50) y saca una bola.
 
 Hace falta un servidor web, porque el juego carga archivos aparte:
 
@@ -25,8 +35,9 @@ y abrir http://localhost:8000
 
 - `index.html`: el juego completo.
 - `salon.json`, `luz-*.webp`, `t-*.webp`, `m-*.webp`: el salón, modelado y con la luz calculada en Blender.
-- `voz-*.json`: locutores. `musica.mp3`: música de fondo.
-- `fuentes/`: guiones de Python con los que se generaron el salón y las voces. Sirven de referencia: usan rutas del equipo donde se crearon.
+- `voz-*.json`: locutores. `sorpresa-*.json`: las frases del modo sorpresa. `musica.mp3`: música de fondo.
+- `actores.json`: el perro, el gato y el repartidor del modo sorpresa, modelados en Blender.
+- `fuentes/`: guiones de Python con los que se generaron el salón, las voces y los personajes (`fuentes/sorpresa/evs.py` tiene la lista de los 50 sucesos). Sirven de referencia: usan rutas del equipo donde se crearon.
 
 ## Créditos
 
