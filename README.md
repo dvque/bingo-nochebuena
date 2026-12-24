@@ -37,7 +37,8 @@ y abrir http://localhost:8000
 - `salon.json`, `luz-*.webp`, `t-*.webp`, `m-*.webp`: el salón, modelado y con la luz calculada en Blender.
 - `voz-*.json`: locutores. `sorpresa-*.json`: las frases del modo sorpresa. `musica.mp3`: música de fondo.
 - `actores.json`: el perro, el gato y el repartidor del modo sorpresa, modelados en Blender.
-- `fuentes/`: guiones de Python con los que se generaron el salón, las voces y los personajes (`fuentes/sorpresa/evs.py` tiene la lista de los 50 sucesos). Sirven de referencia: usan rutas del equipo donde se crearon.
+- `hada.json`: Escarcha, el hada que acompaña a la bola, esculpida en Blender (diseño propio).
+- `fuentes/`: guiones de Python con los que se generaron el salón, las voces y los personajes (`fuentes/sorpresa/evs.py` tiene la lista de los 50 sucesos y `fuentes/sorpresa/hada3d.py`, el hada). Sirven de referencia: usan rutas del equipo donde se crearon.
 
 ## Créditos
 
