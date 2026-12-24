@@ -8,6 +8,7 @@ Bombo de bingo de 90 bolas en 3D para poner en la tele y jugar en familia con ca
 - Una cámara sigue a cada bola en un plano secuencia por un recorrido que siempre cambia.
 - Se apunta el bote al empezar y se reparte entre línea y bingo.
 - Locutor en castellano, música de fondo y celebraciones.
+- Cuatro acompañantes que se turnan en cada bola: un hada, un dragoncito, un perro volador y un pingüino piloto. En Ajustes se puede elegir siempre el mismo.
 - **Modo sorpresa**: 50 sucesos que cambian el orden de la partida (el repartidor trae dos bolas, el perro se come una, se va la luz, los Reyes Magos traen tres…). Sale uno cada cuatro o cinco bolas, sin repetirse, y se anuncia en pantalla para que todos estén atentos. Una bola cantada nunca se anula. Se elige al empezar la partida o en Ajustes.
 - **Modo tele**: si se abre en el navegador de un televisor o en un aparato lento, el juego quita el 3D y funciona en una versión ligera.
 
@@ -37,8 +38,8 @@ y abrir http://localhost:8000
 - `salon.json`, `luz-*.webp`, `t-*.webp`, `m-*.webp`: el salón, modelado y con la luz calculada en Blender.
 - `voz-*.json`: locutores. `sorpresa-*.json`: las frases del modo sorpresa. `musica.mp3`: música de fondo.
 - `actores.json`: el perro, el gato y el repartidor del modo sorpresa, modelados en Blender.
-- `hada.json`: Escarcha, el hada que acompaña a la bola, esculpida en Blender (diseño propio).
-- `fuentes/`: guiones de Python con los que se generaron el salón, las voces y los personajes (`fuentes/sorpresa/evs.py` tiene la lista de los 50 sucesos y `fuentes/sorpresa/hada3d.py`, el hada). Sirven de referencia: usan rutas del equipo donde se crearon.
+- `hada.json` y `amigos.json`: quienes acompañan a la bola (hada, dragoncito, perro volador y pingüino piloto), esculpidos en Blender (diseños propios).
+- `fuentes/`: guiones de Python con los que se generaron el salón, las voces y los personajes (`fuentes/sorpresa/evs.py` tiene la lista de los 50 sucesos y `fuentes/sorpresa/hada3d.py` y `amigos3d.py`, los acompañantes). Sirven de referencia: usan rutas del equipo donde se crearon.
 
 ## Créditos
 
